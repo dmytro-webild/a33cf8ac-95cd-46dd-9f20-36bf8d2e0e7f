@@ -148,7 +148,7 @@ export default function LandingPage() {
           description: "Serving Indore residents with dedicated local support.",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/portrait-smiling-customer-holding-keys_1170-1476.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/portrait-smiling-customer-holding-keys_1170-1476.jpg?_wi=1"
       mediaAnimation="slide-up"
     />
   </div>
@@ -169,21 +169,21 @@ export default function LandingPage() {
           title: "Chauffeur Service",
           description: "Sit back and relax with our expert drivers.",
           buttonIcon: "User",
-          imageSrc: "http://img.b2bpic.net/free-photo/handsome-business-man-by-white-car_1303-16424.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/handsome-business-man-by-white-car_1303-16424.jpg?_wi=1",
           imageAlt: "map location marker pin",
         },
         {
           title: "Local Trips",
           description: "Perfect for city runs and errands within Indore.",
           buttonIcon: "MapPin",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-customer-holding-keys_1170-1476.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-customer-holding-keys_1170-1476.jpg?_wi=2",
           imageAlt: "map location marker pin",
         },
         {
           title: "Outstation Trips",
           description: "Comfortable, reliable cars for your long-distance travel.",
           buttonIcon: "Plane",
-          imageSrc: "http://img.b2bpic.net/free-photo/blue-station-wagon-highway-motion-toward-adventure_169016-69920.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/blue-station-wagon-highway-motion-toward-adventure_169016-69920.jpg?_wi=1",
           imageAlt: "map location marker pin",
         },
       ]}
@@ -203,7 +203,7 @@ export default function LandingPage() {
           id: "c1",
           name: "Economy Sedan",
           price: "₹1,200/day",
-          imageSrc: "http://img.b2bpic.net/free-photo/blue-station-wagon-highway-motion-toward-adventure_169016-69920.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/blue-station-wagon-highway-motion-toward-adventure_169016-69920.jpg?_wi=2",
         },
         {
           id: "c2",
@@ -374,7 +374,7 @@ export default function LandingPage() {
 
   <div id="footer" data-section="footer">
       <FooterMedia
-      imageSrc="http://img.b2bpic.net/free-photo/handsome-business-man-by-white-car_1303-16424.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/handsome-business-man-by-white-car_1303-16424.jpg?_wi=2"
       logoText="UBs Car Rental"
       columns={[
         {
