@@ -89,7 +89,7 @@ export default function LandingPage() {
         { title: "Transparent Pricing", description: "No hidden costs, just simple, affordable rates." },
         { title: "Local Expertise", description: "Serving Indore residents with dedicated local support." },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/portrait-smiling-customer-holding-keys_1170-1476.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/portrait-smiling-customer-holding-keys_1170-1476.jpg?_wi=1"
       mediaAnimation="slide-up"
     />
   </div>
@@ -100,9 +100,9 @@ export default function LandingPage() {
       useInvertedBackground={true}
       features={[
         { title: "Self Drive Rental", description: "Total privacy for your local or long-distance trip.", buttonIcon: Car, imageSrc: "http://img.b2bpic.net/free-photo/3d-render-map-with-local-business-gps-pin-location_107791-15046.jpg", imageAlt: "map location marker pin" },
-        { title: "Chauffeur Service", description: "Sit back and relax with our expert drivers.", buttonIcon: User, imageSrc: "http://img.b2bpic.net/free-photo/handsome-business-man-by-white-car_1303-16424.jpg", imageAlt: "map location marker pin" },
-        { title: "Local Trips", description: "Perfect for city runs and errands within Indore.", buttonIcon: MapPin, imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-customer-holding-keys_1170-1476.jpg", imageAlt: "map location marker pin" },
-        { title: "Outstation Trips", description: "Comfortable, reliable cars for your long-distance travel.", buttonIcon: Plane, imageSrc: "http://img.b2bpic.net/free-photo/blue-station-wagon-highway-motion-toward-adventure_169016-69920.jpg", imageAlt: "map location marker pin" },
+        { title: "Chauffeur Service", description: "Sit back and relax with our expert drivers.", buttonIcon: User, imageSrc: "http://img.b2bpic.net/free-photo/handsome-business-man-by-white-car_1303-16424.jpg?_wi=1", imageAlt: "map location marker pin" },
+        { title: "Local Trips", description: "Perfect for city runs and errands within Indore.", buttonIcon: MapPin, imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-customer-holding-keys_1170-1476.jpg?_wi=2", imageAlt: "map location marker pin" },
+        { title: "Outstation Trips", description: "Comfortable, reliable cars for your long-distance travel.", buttonIcon: Plane, imageSrc: "http://img.b2bpic.net/free-photo/blue-station-wagon-highway-motion-toward-adventure_169016-69920.jpg?_wi=1", imageAlt: "map location marker pin" },
       ]}
       title="Our Services"
       description="Tailored rental solutions for every occasion."
@@ -116,7 +116,7 @@ export default function LandingPage() {
       gridVariant="four-items-2x2-equal-grid"
       useInvertedBackground={false}
       products={[
-        { id: "c1", name: "Economy Sedan", price: "₹1,200/day", imageSrc: "http://img.b2bpic.net/free-photo/blue-station-wagon-highway-motion-toward-adventure_169016-69920.jpg" },
+        { id: "c1", name: "Economy Sedan", price: "₹1,200/day", imageSrc: "http://img.b2bpic.net/free-photo/blue-station-wagon-highway-motion-toward-adventure_169016-69920.jpg?_wi=2" },
         { id: "c2", name: "Family SUV", price: "₹2,500/day", imageSrc: "http://img.b2bpic.net/free-photo/young-couple-choosing-car-car-show-room_1303-15114.jpg" },
         { id: "c3", name: "Premium Sedan", price: "₹3,000/day", imageSrc: "http://img.b2bpic.net/free-photo/luxury-car-parked-outside-elegant-modern-building-generative-ai_188544-8050.jpg" },
         { id: "c4", name: "Compact Hatch", price: "₹999/day", imageSrc: "http://img.b2bpic.net/free-photo/young-person-using-sustainable-mobility_23-2149290908.jpg" },
@@ -197,7 +197,7 @@ export default function LandingPage() {
 
   <div id="footer" data-section="footer">
       <FooterMedia
-      imageSrc="http://img.b2bpic.net/free-photo/handsome-business-man-by-white-car_1303-16424.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/handsome-business-man-by-white-car_1303-16424.jpg?_wi=2"
       logoText="UBs Car Rental"
       columns={[
         {
