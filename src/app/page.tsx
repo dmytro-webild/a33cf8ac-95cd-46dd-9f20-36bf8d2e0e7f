@@ -116,12 +116,11 @@ export default function LandingPage() {
       gridVariant="four-items-2x2-equal-grid"
       useInvertedBackground={false}
       products={[
-        { id: "c1", name: "Economy Sedan", price: "₹1,200/day", imageSrc: "http://img.b2bpic.net/free-photo/blue-station-wagon-highway-motion-toward-adventure_169016-69920.jpg?_wi=2" },
-        { id: "c2", name: "Family SUV", price: "₹2,500/day", imageSrc: "http://img.b2bpic.net/free-photo/young-couple-choosing-car-car-show-room_1303-15114.jpg" },
-        { id: "c3", name: "Premium Sedan", price: "₹3,000/day", imageSrc: "http://img.b2bpic.net/free-photo/luxury-car-parked-outside-elegant-modern-building-generative-ai_188544-8050.jpg" },
-        { id: "c4", name: "Compact Hatch", price: "₹999/day", imageSrc: "http://img.b2bpic.net/free-photo/young-person-using-sustainable-mobility_23-2149290908.jpg" },
-        { id: "c5", name: "Offroad SUV", price: "₹3,500/day", imageSrc: "http://img.b2bpic.net/free-photo/off-road-car-wilderness_23-2151482976.jpg" },
-        { id: "c6", name: "Reliable Sedan", price: "₹1,500/day", imageSrc: "http://img.b2bpic.net/free-photo/person-preparing-get-driver-license_23-2150167543.jpg" },
+        { id: "c1", name: "Economy Sedan", price: "₹1,200/day", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ECmaKulRYMREfw1R6DwkTIS8W2/uploaded-1779691787837-ps2bb3ug.jpg" },
+        { id: "c2", name: "Family SUV", price: "₹2,500/day", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ECmaKulRYMREfw1R6DwkTIS8W2/uploaded-1779691787837-cs73gbz1.jpg" },
+        { id: "c3", name: "Premium Sedan", price: "₹3,000/day", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ECmaKulRYMREfw1R6DwkTIS8W2/uploaded-1779691787837-cen57ncl.jpg" },
+        { id: "c4", name: "Compact Hatch", price: "₹999/day", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ECmaKulRYMREfw1R6DwkTIS8W2/uploaded-1779691787837-rxgk297d.jpg" },
+        { id: "c5", name: "Offroad SUV", price: "₹3,500/day", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ECmaKulRYMREfw1R6DwkTIS8W2/uploaded-1779691787838-hx8zyfsp.jpg" },
       ]}
       title="Our Fleet"
       description="Check our current car availability for your next trip."
